@@ -1,0 +1,11 @@
+{
+  "name": "favorite-stack",
+  "description": "Web app development skill for Node24 + TypeScript + Vite + SQLite + Alpine.js + Pico.css + Pino",
+  "version": "1.0.0",
+  "author": {
+    "name": "oharato"
+  },
+  "homepage": "https://github.com/oharato/favorite-stack",
+  "repository": "https://github.com/oharato/favorite-stack",
+  "keywords": ["typescript", "vite", "sqlite", "alpinejs", "picocss", "pino", "node24"]
+}

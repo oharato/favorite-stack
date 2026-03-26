@@ -1,0 +1,19 @@
+{
+  "name": "favorite-stack",
+  "owner": {
+    "name": "oharato"
+  },
+  "metadata": {
+    "description": "Skills for building web apps with the favorite-stack (Node24 + TypeScript + Vite + SQLite + Alpine.js + Pico.css + Pino)",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "favorite-stack",
+      "source": ".",
+      "description": "Web app development skill: Node24 + TypeScript + Vite + SQLite + Alpine.js + Pico.css + Pino",
+      "version": "1.0.0",
+      "author": { "name": "oharato" }
+    }
+  ]
+}

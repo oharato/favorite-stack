@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Favorite Stack</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+    />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Favorite Stack</h1>
+      </header>
+
+      <article x-data="{ message: 'Hello, Alpine.js + Pico.css!' }">
+        <p x-text="message"></p>
+        <button @click="message = 'It works!'">Click me</button>
+      </article>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3/dist/cdn.min.js" defer></script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
